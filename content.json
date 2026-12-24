@@ -1,0 +1,17 @@
+{
+    "Format": "2.9.0",
+    "Changes":
+    [
+        {
+        "LogName": "Blank JSON load",
+            "Action": "Load",
+            "Target": "Characters/Dialogue/{{ModId}}_Stanley, Characters/schedules/{{ModId}}_Stanley, Strings/schedules/{{ModId}}_Stanley",
+            "FromFile": "assets/data/blank.json"
+        },
+        {
+        "LogName": "The rise of the NPCs!",
+            "Action": "Include",
+            "FromFile": "assets/data/dispos.json"
+        }
+    ]
+}

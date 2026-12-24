@@ -1,0 +1,36 @@
+{
+    "Changes": [
+        {
+            "Action": "EditData",
+            "Target": "Data/Characters",
+            "Entries": {
+                "{{ModId}}_Stanley": {
+                    "DisplayName": "Stanley",
+                    "Gender": "Male",
+                    "Age": "Adult",
+                    "Manner": "Polite",
+                    "SocialAnxiety": "Shy",
+                    "Optimism": "Positive",
+                    "BirthSeason": "fall",
+                    "BirthDay": "12",
+                    "HomeRegion": "Town", //where?
+                    "CanBeRomanced": false, //YES PLEASE but in future
+                        "CanVisitIsland": false, //not yet, no resort strings
+                    "SpouseAdopts": true,
+                    "IntroductionsQuest": true,
+                    "ItemDeliveryQuests": true,
+                    "WinterStarParticipant": true,
+
+                    "Home": [
+                        {
+                            "Id": "Default",
+                            "Location": "Saloon",
+                            "Tile": { "X": 29, "Y": 7 },
+                            "Direction": "Right"
+                        }
+                    ]
+                }
+            }
+        }
+    ]
+}
