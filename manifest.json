@@ -4,8 +4,13 @@
   "Version": "1.0.0",
   "Description": "The dsCat Expansion, always growing",
   "UniqueID": "dotSalsaCat.dsCatExpansion",
-  "UpdateKeys": ["Nexus:???"],
   "ContentPackFor": {
     "UniqueID": "Pathoschild.ContentPatcher"
-  }
+  },
+  "Dependencies": [
+    {
+      "UniqueID": "spacechase0.JsonAssets",
+      "IsRequired": true
+    }
+  ]
 }
