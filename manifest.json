@@ -7,11 +7,10 @@
   "ContentPackFor": {
     "UniqueID": "Pathoschild.ContentPatcher"
   },
-   "Dependencies": [
+  "Dependencies": [
     {
       "UniqueID": "spacechase0.JsonAssets",
-      "IsRequired": true,
-   },
-   ],
-
+      "IsRequired": true
+    }
+  ]
 }
