@@ -29,6 +29,11 @@
             "LogName": "Personality is key",
             "Action": "Include",
             "FromFile": "assets/data/dialogue.json"
+        },
+        {
+            "LogName": "They need to go somewhere, right?",
+            "Action": "Include",
+            "FromFile": "assets/data/schedule.json"
         }
     ]
 }

@@ -1,0 +1,27 @@
+{
+  "Changes": [
+    {
+      "LogName": "Stanley Schedule Data",
+      "Action": "EditData",
+      "Target": "Characters/schedules/{{ModId}}_Stanley",
+      "Entries": {
+        "rain": "930 Saloon 34 19 3 \"Strings\\schedules\\{{ModId}}_Stanley:rain.000\"/2300 Saloon 29 7 2",
+        "Wed": "900 Town 43 57 0 \"Strings\\schedules\\{{ModId}}_Stanley:wed.000\"/1200 Town 31 67 2/1800 Saloon 34 19 3/2300 Saloon 29 7 2",
+        "Sat": "830 Town 47 87 2/1130 Town 16 66 0/1500 Town 92 50 1 \"Strings\\schedules\\{{ModId}}_Stanley:sat.000\"/1900 Saloon 34 19 3/2300 Saloon 29 7 2",
+        "Fri": "1000 Town 31 67 2/1400 Mountain 48 27 2/1730 Saloon 34 19 3 \"Strings\\schedules\\{{ModId}}_Stanley:saloon.000\"/2330 Saloon 29 7 2",
+        "spring": "930 Town 31 67 2/1330 Town 64 51 2/1800 Saloon 34 19 3/2300 Saloon 29 7 2"
+      } 
+    },
+    {
+      "LogName": "Stanley Schedule Dialogue",
+      "Action": "EditData",
+      "Target": "Strings/schedules/{{ModId}}_Stanley",
+      "Entries": {
+        "rain.000": "Too wet out there today. Hanging by the fireplace instead.$h",
+        "wed.000": "Locked. Every single Wednesday. Unbelievable.$a",
+        "sat.000": "Just checking the usual spots on my wataswpl-day route.$u",
+        "saloon.000": "Nothing beats grabbing a spot by the fire on a Friday night.$h"
+      }
+    }
+  ]
+}

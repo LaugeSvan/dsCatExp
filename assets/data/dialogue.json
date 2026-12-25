@@ -25,77 +25,52 @@
         "DumpsterDiveComment": "Don't do that in front of others.$s",
         "FlowerDance_Decline": "No, it's ok.$u",
         "GreenRain": "What's happening?$s",
-        "GreenRain_2": "It seems like this comes again every year..$s#$b#Better get used to it!$h",
-        "GreenRainFinished": "Well, now i can get around town again.$a",
-        "AcceptGift_(O)StardropTea": "No, really? I love this!£h",
+        "GreenRain_2": "It seems like this comes again every year...$s#$b#Better get used to it!$h",
+        "GreenRainFinished": "Well, now I can get around town again.$a",
+        "AcceptGift_(O)StardropTea": "No, really? I love this!$h",
 
         // Base Weekday Fallbacks (0 Hearts)
         "Mon": "I hate mondays.$a",
         "Tue": "Monday's over, am I right?$h",
         "Wed": "Needed to pick something up from the general store today, but...$u#$b#(mumbles) Pierre... closed on Wednesdays... completely unnecessary...$s",
-        "Thu": "",
-        "Fri": "",
-        "Sat": "",
-        "Sun": "People say \"Sunday is a chill day\" No, I'm just preparing for tomorrow$s",
+        "Thu": "Have you tried Gus' coffee yet, @?$s#$b#It's decent but a Triple Shot Espresso can get me going.$h",
+        "Fri": "Friday nights at the saloon get pretty loud.#$b#Still, it's not a bad place to unwind.",
+        "Sat": "Today is my \"walk around town and see what people left\"-day.$h#$b#It's abbreviated to wataswpl-day, it's stupid, I know.$h",
+        "Sun": "People say \"Sunday is a chill day.\" No, I'm just preparing for tomorrow.$s",
 
         // 2 Hearts
-        "Mon2": "",
-        "Tue2": "",
-        "Wed2": "",
-        "Thu2": "",
-        "Fri2": "",
-        "Sat2": "",
-        "Sun2": "",
+        "Tue2": "Grabbing a coffee?$h#$b#At least someone in town has common sense.$u",
+        "Sat2": "You're welcome to join my wataswpl-day route, @.#$b#Just keep an eye out for the good spots.$h",
 
         // 4 Hearts
-        "Mon4": "",
-        "Tue4": "",
-        "Wed4": "",
-        "Thu4": "",
-        "Fri4": "",
-        "Sat4": "",
-        "Sun4": "",
+        "Wed4": "I already bought my supplies yesterday so I don't have to deal with Pierre's closed door.#$b#Look at me, planning ahead.$h",
+        "Fri4": "If you're heading to the saloon tonight, grab a seat near the back.#$b#Way better than standing next to the jukebox.$u",
 
         // 6 Hearts
-        "Mon6": "",
-        "Tue6": "",
-        "Wed6": "",
-        "Thu6": "",
-        "Fri6": "",
-        "Sat6": "",
-        "Sun6": "",
+        "Mon6": "Mondays still suck, @.$a#$b#...Talking to you makes them slightly more tolerable, though.$h",
+        "Sun6": "I used to spend all of Sunday dreading the week ahead.$s#$b#Having a good friend in town actually helps.$h",
 
         // 8 Hearts
-        "Mon8": "",
-        "Tue8": "",
-        "Wed8": "",
-        "Thu8": "",
-        "Fri8": "",
-        "Sat8": "",
-        "Sun8": "",
+        "Thu8": "I brewed an extra pot of coffee this morning just in case you stopped by.#$b#Don't tell Gus, I still need my saloon tab.$u",
+        "Sat8": "You know, most people think my scavenging walks are weird.#$b#Glad you don't judge, @.$h",
 
         // 10 Hearts
-        "Mon10": "",
-        "Tue10": "",
-        "Wed10": "",
-        "Thu10": "",
-        "Fri10": "",
-        "Sat10": "",
-        "Sun10": "",
+        "Mon10": "Alright, maybe Mondays aren't completely irredeemable.#$b#Still hate mornings, though. Don't push it.$h",
+        "Fri10": "Between you and me, @, you're easily my favorite person in Pelican Town.#$b#Now let's go grab a drink before the saloon gets packed.$h",
 
         // Specific Days
         "spring_1": "First day of the new year, you can find daffodils everywhere!$h",
-        "summer_1": "Summer is so hot! $s",
+        "summer_1": "Summer is so hot!$s",
         "fall_1": "Fall is such a cozy month.$h",
         "winter_1": "It's getting cold now, make sure to wear a lot of clothes.$h",
-        "spring_12": "The Egg Festival is tomorrow, I think Abigail is going to win this year.",
-        "spring_23": "Who will you dance with at the flower dance tomorrow?",
-        "summer_10": "I have something special to put in the soup tomorrow...$", //duck mayonnaise? reference to first spawn??
-        "summer_27": "I'm not going tomorrow.. I have better things to do.$u",
-        "fall_15": "",
-        "fall_26": "",
-        "winter_7": "",
-        "winter_24": ""
+        "spring_12": "The Egg Festival is tomorrow, I think Abigail is going to win again this year.",
+        "spring_23": "Who will you dance with at the flower dance tomorrow?$h",
+        "summer_10": "I have something special to put in the soup tomorrow...$u",
+        "summer_27": "I'm not going tomorrow... I have better things to do.$u",
+        "fall_15": "Tomorrow will be just as boring as last year...$h",
+        "fall_26": "Between you and me, I always get to the prize first, but I don't want it.$h",
+        "winter_7": "Are you good at catching fish?$h",
+        "winter_24": "The feast of the winter star is tomorrow, and I can't wait to see who your secret gift-giver is!$h#$b#You always give good gifts, you know.$h"
       }
     },
     {
@@ -103,7 +78,7 @@
       "Action": "EditData",
       "Target": "Characters/Dialogue/rainy",
       "Entries": {
-        "{{ModId}}_Stanley": ""
+        "{{ModId}}_Stanley": "{{Random: Rainy days add an extra taste to coffee, @.$h && Watch your step out there, the paths get pretty muddy.$s && At least the rain keeps everyone else indoors on my scavenging routes.$u |inputSeparator=&&}}"
       }
     }
   ]
