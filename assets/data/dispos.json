@@ -13,13 +13,15 @@
                     "Optimism": "Positive",
                     "BirthSeason": "fall",
                     "BirthDay": "12",
-                    "HomeRegion": "Town", //where?
+                    "HomeRegion": "Town", //where? rn saloon had to be somewhere
                     "CanBeRomanced": false, //YES PLEASE but in future
                         "CanVisitIsland": false, //not yet, no resort strings
                     "SpouseAdopts": true,
                     "IntroductionsQuest": true,
                     "ItemDeliveryQuests": true,
-                    "WinterStarParticipant": true,
+                    "WinterStarParticipant": false,
+                    "DumpsterDiveFriendshipEffect": 10,
+                    "DumpsterDiveEmote": 8,
 
                     "Home": [
                         {
