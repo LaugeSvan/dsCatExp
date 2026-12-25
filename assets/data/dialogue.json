@@ -1,0 +1,110 @@
+{
+  "Changes": [
+    {
+      "LogName": "Stanley Dialogue",
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/{{ModId}}_Stanley",
+      "Entries": {
+        "Introduction": "Hey! Welcome to the town, good trip?$h",
+
+        // Vanilla Conversation Topics
+        "cc_Begin": "You actually went into that old building?$u#$b#It could fall down any minute!$s",
+        "cc_Boulder": "I've seen some weird glimmers in the river by the mines...$u",
+        "cc_Bridge": "The bridge? The one by the guild?$u#$b#I'll go have a look sometime.$h",
+        "cc_Bus": "I can go to the desert now? Nice!$h",
+        "cc_Greenhouse": "A greenhouse? You know, you can grow coffee beans in there!#$b#I love coffee, you know!$h",
+        "cc_Minecart": "Minecarts, you say. Where do they go?$u",
+        "cc_Complete": "How did you fix that old overgrown shed?$u",
+        "movieTheater": "A movie theater?$u#$b#Nice!$h",
+        "willyCrabs": "There were a little too many crabs.$s#$b#No more!$h",
+        "pamHouseUpgrade": "You were very generous for paying for Pam's new house!$h",
+        "pamHouseUpgradeAnonymous": "Who do you think funded Pam's new house?$s",
+
+        // 1.6 & Specific Dialogue
+        "MovieInvite_Invited": "Really? I'd love to!$l",
+        "DumpsterDiveComment": "Don't do that in front of others.$s",
+        "FlowerDance_Decline": "No, it's ok.$u",
+        "GreenRain": "What's happening?$s",
+        "GreenRain_2": "It seems like this comes again every year..$s#$b#Better get used to it!$h",
+        "GreenRainFinished": "Well, now i can get around town again.$a",
+        "AcceptGift_(O)StardropTea": "No, really? I love this!£h",
+
+        // Base Weekday Fallbacks (0 Hearts)
+        "Mon": "I hate mondays.$a",
+        "Tue": "Monday's over, am I right?$h",
+        "Wed": "Needed to pick something up from the general store today, but...$u#$b#(mumbles) Pierre... closed on Wednesdays... completely unnecessary...$s",
+        "Thu": "",
+        "Fri": "",
+        "Sat": "",
+        "Sun": "People say \"Sunday is a chill day\" No, I'm just preparing for tomorrow$s",
+
+        // 2 Hearts
+        "Mon2": "",
+        "Tue2": "",
+        "Wed2": "",
+        "Thu2": "",
+        "Fri2": "",
+        "Sat2": "",
+        "Sun2": "",
+
+        // 4 Hearts
+        "Mon4": "",
+        "Tue4": "",
+        "Wed4": "",
+        "Thu4": "",
+        "Fri4": "",
+        "Sat4": "",
+        "Sun4": "",
+
+        // 6 Hearts
+        "Mon6": "",
+        "Tue6": "",
+        "Wed6": "",
+        "Thu6": "",
+        "Fri6": "",
+        "Sat6": "",
+        "Sun6": "",
+
+        // 8 Hearts
+        "Mon8": "",
+        "Tue8": "",
+        "Wed8": "",
+        "Thu8": "",
+        "Fri8": "",
+        "Sat8": "",
+        "Sun8": "",
+
+        // 10 Hearts
+        "Mon10": "",
+        "Tue10": "",
+        "Wed10": "",
+        "Thu10": "",
+        "Fri10": "",
+        "Sat10": "",
+        "Sun10": "",
+
+        // Specific Days
+        "spring_1": "First day of the new year, you can find daffodils everywhere!$h",
+        "summer_1": "Summer is so hot! $s",
+        "fall_1": "Fall is such a cozy month.$h",
+        "winter_1": "It's getting cold now, make sure to wear a lot of clothes.$h",
+        "spring_12": "The Egg Festival is tomorrow, I think Abigail is going to win this year.",
+        "spring_23": "Who will you dance with at the flower dance tomorrow?",
+        "summer_10": "I have something special to put in the soup tomorrow...$", //duck mayonnaise? reference to first spawn??
+        "summer_27": "I'm not going tomorrow.. I have better things to do.$u",
+        "fall_15": "",
+        "fall_26": "",
+        "winter_7": "",
+        "winter_24": ""
+      }
+    },
+    {
+      "LogName": "Stanley Rainy Dialogue",
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/rainy",
+      "Entries": {
+        "{{ModId}}_Stanley": ""
+      }
+    }
+  ]
+}

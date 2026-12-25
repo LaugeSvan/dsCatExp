@@ -3,15 +3,32 @@
     "Changes":
     [
         {
-        "LogName": "Blank JSON load",
+            "LogName": "Blank JSON load",
             "Action": "Load",
             "Target": "Characters/Dialogue/{{ModId}}_Stanley, Characters/schedules/{{ModId}}_Stanley, Strings/schedules/{{ModId}}_Stanley",
             "FromFile": "assets/data/blank.json"
         },
         {
-        "LogName": "The rise of the NPCs!",
+            "LogName": "The rise of the NPCs!",
             "Action": "Include",
             "FromFile": "assets/data/dispos.json"
+        },
+        {
+            "LogName": "Glue on a face",
+            "Action": "Load",
+            "Target": "Portraits/{{ModId}}_Stanley",
+            "FromFile": "assets/images/portraits/stanley.png"
+        },
+        {
+            "LogName": "Give them a body",
+            "Action": "Load",
+            "Target": "Characters/{{ModId}}_Stanley",
+            "FromFile": "assets/images/sprites/stanley.png"
+        },
+        {
+            "LogName": "Personality is key",
+            "Action": "Include",
+            "FromFile": "assets/data/dialogue.json"
         }
     ]
 }
